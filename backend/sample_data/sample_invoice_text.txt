@@ -1,0 +1,25 @@
+MICROSOFT IRELAND OPERATIONS LIMITED
+One Microsoft Place, South County Business Park
+Leopardstown, Dublin 18, Ireland
+VAT ID: EL123456789
+
+INVOICE
+
+Invoice Number: INV-2024-001
+Invoice Date: 2024-01-12
+Due Date: 2024-02-12
+
+Bill To:
+Acme Hellas SA
+Athens, Greece
+
+Description                          Qty     Unit Price   Total
+Microsoft 365 Business Standard      10      €8.00        €80.00
+Power BI Pro                         10      €9.20        €92.00
+
+Subtotal:    €1,000.00
+VAT (24%):   €240.00
+Total Amount Due: €1,240.00
+
+Payment Status: PAID
+Currency: EUR
